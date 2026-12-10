@@ -89,35 +89,6 @@ Canvas force-directed network graph tracking money laundering clusters, shared h
 
 ---
 
-## 🚀 Quick Start & Local Run
-
-### Option A: Streamlit Python App
-```bash
-# Install dependencies
-pip install -r requirements.txt
-
-# Run Streamlit
-streamlit run app.py
-```
-Opens in your browser at `http://localhost:8501`.
-
-### Option B: HTML5 Cyber-Fintech Dashboard
-```bash
-# Simple Python HTTP Server
-python -m http.server 8085
-```
-Opens in your browser at `http://localhost:8085` or simply double-click `index.html`.
-
----
-
-## ☁️ Deploy to Streamlit Community Cloud (Free)
-
-1. Fork or push this repository to GitHub.
-2. Go to [share.streamlit.io](https://share.streamlit.io).
-3. Connect your repository, set the main file to `app.py`, and click **Deploy**.
-4. Your application will be live globally at `https://<your-app-name>.streamlit.app`!
-
----
-
-## 📄 License
-Distributed under the MIT License. See `LICENSE` for more information.
+ 
+# live app link
+https://frictionzero-ai-dxmo4z9brmc4e4t9zffycc.streamlit.app/
